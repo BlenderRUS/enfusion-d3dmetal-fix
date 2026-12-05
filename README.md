@@ -10,8 +10,8 @@ A `dxgi.dll` for Arma Reforger under CrossOver on Apple Silicon Macs. It fixes t
 
 *Русская версия ниже.*
 
-**Requirements:** Apple Silicon Mac, CrossOver with the D3DMetal backend (tested: CrossOver 26.2,
-D3DMetal 3.0), a bottle with Windows Steam and Arma Reforger.
+**Requirements:** Apple Silicon Mac, CrossOver with the D3DMetal backend (tested: CrossOver 26.2
+and 26.3, D3DMetal 3.0), a bottle with Windows Steam and Arma Reforger.
 
 **Install:** download `enfusion-d3dmetal-fix-1.0.zip` from
 [Releases](https://github.com/BlenderRUS/enfusion-d3dmetal-fix/releases), copy `dxgi.dll` into
@@ -47,7 +47,7 @@ to the original repository: https://github.com/BlenderRUS/enfusion-d3dmetal-fix
 ## Что нужно
 
 - Mac на Apple Silicon (M1 и новее). D3DMetal работает только на нём.
-- CrossOver с графическим бэкендом D3DMetal. Проверено на CrossOver 26.2 (D3DMetal 3.0).
+- CrossOver с графическим бэкендом D3DMetal. Проверено на CrossOver 26.2 и 26.3 (D3DMetal 3.0).
 - Бутылка (bottle) с Windows-версией Steam, в которой установлена Arma Reforger.
 
 ## Установка
@@ -79,7 +79,9 @@ BOTTLE="Steam" ./run-reforger.sh -window      # оконный режим; бе�
 
 - Без BattlEye: на серверах с BattlEye будет кик (`GAME_RESTART_REQUIRED`). Работают одиночные
   режимы и серверы без BattlEye.
-- Проверено на одной системе: MacBook Pro M5, macOS 27.0.1, CrossOver 26.2 (D3DMetal 3.0).
+- Проверено на двух системах: MacBook Pro M5, macOS 27.0.1, CrossOver 26.2 (D3DMetal 3.0) и
+  MacBook Pro M4 Max, macOS 27.2.1, CrossOver 26.3.0 (D3DMetal 3.0), Arma Reforger 1.9.0.42
+  (отчёт: #2).
   Версия macOS здесь почти ни при чём: обе ошибки сидят в D3DMetal. Если CodeWeavers или Apple
   исправят их в новых версиях, библиотека просто станет лишней, ломать она ничего не будет.
 
